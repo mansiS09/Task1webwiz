@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TASK1</title>
+  <link href="./dist/output.css" rel="stylesheet">
+</head>
+<body>
+
+  <!--INTRO PAGE-->
+  <section class="text-center mb-12 px-4 py-16 bg-linear-to-br from-violet-900 via-violet-300 to-violet-900 rounded-2xl m-0.5">
+    <p class="text-center text-3xl md:text-5xl font-black text-blue-900 mb-4">A Beginner's Guide to WebDev</p>
+    <p class="text-lg text-white-600 dark:text-white-400 max-w-2xl mx-auto">So you want to build your very first website and much more, don't worry, I got you!</p>
+    
+  </section>
+
+  <!--ROADMAP-->
+<div class="max-w-6xl mx-auto px-4 py-10 font-sans">
+
+    <div class="text-center mb-12">
+        <h1 class="text-3xl md:text-5xl font-black text-blue-900 mb-4">
+            Your Web Dev Roadmap
+        </h1>
+        <p class="text-lg text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">
+            Here is are the 3 big pillars of webdev.
+        </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+        <div class="p-6 bg-white bg-linear-to-r from-blue-200 via-blue-600 to-blue-900 rounded-2xl shadow-md border-t-8 border-blue-500 hover:shadow-xl transition-shadow">
+            <h2 class="text-xl font-bold text-blue-700 mb-4">Pillar 1: HTML</h2>
+            <p class="text-sm leading-relaxed text-slate-700 dark:text-slate-900">
+                Building the skeleton! <br><br>
+                <strong>• Basics:</strong> Headings & Lists <br>
+                <strong>• Links:</strong> The anchor tag <br>
+                <strong>• Forms:</strong> Inputs & Buttons
+            </p>
+        </div>
+
+        <div class="p-6 bg-white bg-linear-to-r from-green-200 via-green-600 to-green-900 rounded-2xl shadow-md border-t-8 border-emerald-500 hover:shadow-xl transition-shadow">
+            <h2 class="text-xl font-bold text-emerald-700 mb-4">Pillar 2: CSS</h2>
+            <p class="text-sm leading-relaxed text-slate-700 dark:text-slate-900">
+                Making it beautiful! <br><br>
+                <strong>• Design:</strong> Colors & Fonts <br>
+                <strong>• Layout:</strong> Flex & Grid <br>
+                <strong>• Mobile:</strong> Responsive Design
+            </p>
+        </div>
+
+        <div class="p-6 bg-white bg-linear-to-r from-amber-200 via-amber-600 to-amber-800 rounded-2xl shadow-md border-t-8 border-amber-500 hover:shadow-xl transition-shadow">
+            <h2 class="text-xl font-bold text-amber-700 mb-4">Pillar 3: JavaScript</h2>
+            <p class="text-sm leading-relaxed text-slate-700 dark:text-slate-900">
+                Adding the brain! <br><br>
+                <strong>• Logic:</strong> If/Else & Loops <br>
+                <strong>• Action:</strong> Click events <br>
+                <strong>• Data:</strong> Fetching APIs
+            </p>
+        </div>
+
+    </div>
+
+    <div class="mt-12 text-center">
+        <button class="w-full md:w-auto px-10 py-4 bg-blue-600 text-white font-bold rounded-full hover:bg-blue-700 active:scale-95 transition-all">
+            Start Learning Now!
+        </button>
+    </div>
+
+    
+    <!--html-->
+<section class="max-w-6xl mx-auto px-4 py-16 m-15 bg-linear-to-br from-orange-300 to-amber-500  font-sans">
+
+    <div class="text-center mb-16">
+        <span class="px-4 py-1 bg-orange-100 text-orange-600 rounded-full text-sm font-bold tracking-widest uppercase">
+            Phase 01
+        </span>
+        <h2 class="mt-4 text-4xl md:text-6xl font-black bg-linear-to-r from-orange-600 to-amber-900 bg-clip-text text-transparent">
+            Mastering HTML5
+        </h2>
+        <p class="mt-4 text-lg text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">
+            The skeleton of the web. Without HTML, there is no internet. <br> 
+            Let's learn how to structure content like a pro!
+        </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <div class="group p-8 bg-white dark:bg-slate-800 rounded-3xl shadow-sm hover:shadow-2xl transition-all border border-slate-100 dark:border-slate-700">
+            <div class="w-12 h-12 mb-6 flex items-center justify-center rounded-xl bg-linear-to-br from-orange-500 to-amber-400 text-white shadow-lg">
+                <span class="font-bold">01</span>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Document Structure</h3>
+            <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                Learn the boilerplate code: `&lt;!DOCTYPE html&gt;`, `&lt;head&gt;`, and the `&lt;body&gt;` tag where all the magic happens.
+            </p>
+        </div>
+
+        <div class="group p-8 bg-white dark:bg-slate-800 rounded-3xl shadow-sm hover:shadow-2xl transition-all border border-slate-100 dark:border-slate-700">
+            <div class="w-12 h-12 mb-6 flex items-center justify-center rounded-xl bg-linear-to-br from-orange-500 to-amber-400 text-white shadow-lg">
+                <span class="font-bold">02</span>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Semantic Elements</h3>
+            <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                Don't just use divs! Use `&lt;header&gt;`, `&lt;main&gt;`, and `&lt;footer&gt;` to help Google understand your content.
+            </p>
+        </div>
+
+        <div class="group p-8 bg-white dark:bg-slate-800 rounded-3xl shadow-sm hover:shadow-2xl transition-all border border-slate-100 dark:border-slate-700">
+            <div class="w-12 h-12 mb-6 flex items-center justify-center rounded-xl bg-linear-to-br from-orange-500 to-amber-400 text-white shadow-lg">
+                <span class="font-bold">03</span>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Forms & Interactivity</h3>
+            <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                Build login screens and contact pages using `&lt;form&gt;`, `&lt;input&gt;`, and the very important `&lt;button&gt;`.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!--css-->
+<section class="max-w-6xl mx-auto px-4 py-16 m-15 bg-linear-to-br from-violet-100 to-blue-600 font-sans">
+
+    <div class="text-center mb-16">
+        <span class="px-4 py-1 bg-indigo-100 text-indigo-600 rounded-full text-sm font-bold tracking-widest uppercase">
+            Phase 02
+        </span>
+        <h2 class="mt-4 text-4xl md:text-6xl font-black bg-linear-to-r from-indigo-600 to-blue-900 bg-clip-text text-transparent">
+            Styling with CSS
+        </h2>
+        <p class="mt-4 text-lg text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">
+            Design is where your site finds its soul. <br> 
+            Learn to control colors, fonts, and layouts to build beautiful experiences.
+        </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <div class="group p-8 bg-white dark:bg-slate-800 rounded-3xl shadow-sm hover:shadow-2xl transition-all border border-slate-100 dark:border-slate-700">
+            <div class="w-12 h-12 mb-6 flex items-center justify-center rounded-xl bg-linear-to-br from-indigo-500 to-blue-400 text-white shadow-lg">
+                <span class="font-bold">01</span>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">The Box Model</h3>
+            <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                Everything in CSS is a box! Master <strong>Padding, Borders, and Margins</strong> to control the exact spacing of every element.
+            </p>
+        </div>
+
+        <div class="group p-8 bg-white dark:bg-slate-800 rounded-3xl shadow-sm hover:shadow-2xl transition-all border border-slate-100 dark:border-slate-700">
+            <div class="w-12 h-12 mb-6 flex items-center justify-center rounded-xl bg-linear-to-br from-indigo-500 to-blue-400 text-white shadow-lg">
+                <span class="font-bold">02</span>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Modern Layouts</h3>
+            <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                Use <strong>Flexbox</strong> for one-dimensional rows and <strong>CSS Grid</strong> for complex 2D layouts. No more old hacks!
+            </p>
+        </div>
+
+        <div class="group p-8 bg-white dark:bg-slate-800 rounded-3xl shadow-sm hover:shadow-2xl transition-all border border-slate-100 dark:border-slate-700">
+            <div class="w-12 h-12 mb-6 flex items-center justify-center rounded-xl bg-linear-to-br from-indigo-500 to-blue-400 text-white shadow-lg">
+                <span class="font-bold">03</span>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Media Queries</h3>
+            <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                Make your site look perfect on mobile. Learn how to change styles based on the device's screen size.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!--js-->
+<section class="max-w-6xl mx-auto px-4 py-16 m-15 bg-linear-to-br from-green-100 to-green-600 font-sans">
+
+    <div class="text-center mb-16">
+        <span class="px-4 py-1 bg-amber-100 text-amber-900 rounded-full text-sm font-bold tracking-widest uppercase">
+            Phase 03
+        </span>
+        <h2 class="mt-4 text-4xl md:text-6xl font-black bg-linear-to-r from-green-600 to-green-900 bg-clip-text text-transparent">
+            Logic with JavaScript
+        </h2>
+        <p class="mt-4 text-lg text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">
+            Give your website a brain! <br> 
+            Learn how to handle data, react to user clicks, and build real apps.
+        </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <div class="group p-8 bg-white dark:bg-slate-800 rounded-3xl shadow-sm hover:shadow-2xl transition-all border border-slate-100 dark:border-slate-700">
+            <div class="w-12 h-12 mb-6 flex items-center justify-center rounded-xl bg-linear-to-br from-green-900 to-green-400 text-white shadow-lg">
+                <span class="font-bold">01</span>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Core Logic</h3>
+            <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                Master <strong>Variables, Functions, and Loops</strong>. This is the foundation of every programming language on earth.
+            </p>
+        </div>
+
+        <div class="group p-8 bg-white dark:bg-slate-800 rounded-3xl shadow-sm hover:shadow-2xl transition-all border border-slate-100 dark:border-slate-700">
+            <div class="w-12 h-12 mb-6 flex items-center justify-center rounded-xl bg-linear-to-br from-green-900 to-green-400 text-white shadow-lg">
+                <span class="font-bold">02</span>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">DOM Manipulation</h3>
+            <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                Learn how to "grab" your HTML elements and change their text, colors, or visibility using JavaScript code.
+            </p>
+        </div>
+
+        <div class="group p-8 bg-white dark:bg-slate-800 rounded-3xl shadow-sm hover:shadow-2xl transition-all border border-slate-100 dark:border-slate-700">
+            <div class="w-12 h-12 mb-6 flex items-center justify-center rounded-xl bg-linear-to-br from-green-900 to-green-400 text-white shadow-lg">
+                <span class="font-bold">03</span>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Interactivity</h3>
+            <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                Make buttons click, menus slide, and fetch real-time data from the internet using <strong>Fetch and APIs</strong>.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!--resources-->
+<section id="resources" class="max-w-6xl mx-auto px-4 py-20 font-sans">
+
+    <div class="mb-12">
+        <h2 class="text-3xl md:text-5xl text-center font-black text-slate-900 dark:blue-500 mb-4">
+            Recommended Resources
+        </h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 group relative p-8 bg-white dark:bg-slate-800 rounded-3xl border border-slate-200 dark:border-slate-700 transition-all duration-300  hover:border-blue-500">
+      
+          <div class="flex items-center justify-between mb-6">
+      
+            </div>
+            <h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-2 italic">Don't just stop here go far and beyond with these resources:</h3>
+            <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">
+                <strong>freeCodeCamp</strong><br>
+                Category: Interactive Certification
+                Description: The most famous free site to learn by doing. You'll build 5 projects for every certification you earn.<br>
+                <div class="text-blue-600 font-bold text-sm inline-flex items-center group-hover:underline">
+                  <a href="https://www.freecodecamp.org" target="_blank">
+    Visit Site</a> <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+            </div>
+            <br>
+                <strong>The Odin Projec</strong><br>
+                Category: Full-Stack Path
+                Description: A legendary open-source curriculum. It teaches you how to set up a real dev environment and build a professional portfolio.<br>
+                <div class="text-blue-600 font-bold text-sm inline-flex items-center group-hover:underline">
+                <a href="https://www.theodinproject.com" target="_blank">
+    Visit Site</a> <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+            </div>
+            <br>
+                <strong>W3Schools</strong><br>
+                Category: Quick Reference
+                Description: Perfect for beginners. Use their "Try It Yourself" editor to test HTML tags and CSS properties in seconds<br>
+                <div class="text-blue-600 font-bold text-sm inline-flex items-center group-hover:underline">
+                    <a href="https://www.w3schools.com" target="_blank">
+    Visit Site</a> <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </div>
+            </p>
+    </div>
+</section>
+
+
+</body>
+</html>
